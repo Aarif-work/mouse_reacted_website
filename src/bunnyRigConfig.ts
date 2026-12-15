@@ -11,9 +11,8 @@ export interface IrisSpec {
   socketPoints: [number, number][];
 }
 
-export const BUNNY_IMAGE_URL = '/assets/aistudio/websitw_790e4d83.webp';
-export const BUNNY_DEMO_VIDEO_URL =
-  '/assets/aistudio/Animate_bunny_gaze_sequence_2f62dbf8_57339ddb.mp4';
+export const BUNNY_IMAGE_URL = `${import.meta.env.BASE_URL}assets/aistudio/websitw_790e4d83.webp`;
+export const BUNNY_DEMO_VIDEO_URL = `${import.meta.env.BASE_URL}assets/aistudio/Animate_bunny_gaze_sequence_2f62dbf8_57339ddb.mp4`;
 
 export const IMAGE_ASPECT = 2720 / 1530; // Exact 16:9
 export const SITE_BG_RGB = { r: 253, g: 237, b: 240 }; // #fdedf0

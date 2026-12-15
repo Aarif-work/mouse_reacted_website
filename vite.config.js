@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+  base: '/mouse_reacted_website/',
   plugins: [react(), tailwindcss()],
 });
